@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="490.0" y="42" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#0b2a66">Entropia individual - WORST</text>
+<text x="178" y="111.6" text-anchor="end" font-family="Arial" font-size="14" fill="#1f2937">age</text>
+<rect x="190.0" y="90.0" width="700.0" height="33.2" rx="4" fill="#dc2626"/>
+<text x="898.0" y="111.6" text-anchor="start" font-family="Arial" font-size="13" fill="#111827">1.5850</text>
+<text x="178" y="156.9" text-anchor="end" font-family="Arial" font-size="14" fill="#1f2937">BMI</text>
+<rect x="190.0" y="135.2" width="700.0" height="33.2" rx="4" fill="#dc2626"/>
+<text x="898.0" y="156.9" text-anchor="start" font-family="Arial" font-size="13" fill="#111827">1.5850</text>
+<text x="178" y="202.1" text-anchor="end" font-family="Arial" font-size="14" fill="#1f2937">sysBP</text>
+<rect x="190.0" y="180.5" width="700.0" height="33.2" rx="4" fill="#dc2626"/>
+<text x="898.0" y="202.1" text-anchor="start" font-family="Arial" font-size="13" fill="#111827">1.5850</text>
+<text x="178" y="247.4" text-anchor="end" font-family="Arial" font-size="14" fill="#1f2937">totChol</text>
+<rect x="190.0" y="225.8" width="700.0" height="33.2" rx="4" fill="#dc2626"/>
+<text x="898.0" y="247.4" text-anchor="start" font-family="Arial" font-size="13" fill="#111827">1.5850</text>
+<text x="178" y="292.6" text-anchor="end" font-family="Arial" font-size="14" fill="#1f2937">heartRate</text>
+<rect x="190.0" y="271.0" width="700.0" height="33.2" rx="4" fill="#dc2626"/>
+<text x="898.0" y="292.6" text-anchor="start" font-family="Arial" font-size="13" fill="#111827">1.5850</text>
+<text x="178" y="337.9" text-anchor="end" font-family="Arial" font-size="14" fill="#1f2937">prevalentHyp</text>
+<rect x="190.0" y="316.2" width="441.6" height="33.2" rx="4" fill="#dc2626"/>
+<text x="639.6" y="337.9" text-anchor="start" font-family="Arial" font-size="13" fill="#111827">1.0000</text>
+<text x="178" y="383.1" text-anchor="end" font-family="Arial" font-size="14" fill="#1f2937">currentSmoker</text>
+<rect x="190.0" y="361.5" width="441.2" height="33.2" rx="4" fill="#dc2626"/>
+<text x="639.2" y="383.1" text-anchor="start" font-family="Arial" font-size="13" fill="#111827">0.9989</text>
+<text x="178" y="428.4" text-anchor="end" font-family="Arial" font-size="14" fill="#1f2937">diabetes</text>
+<rect x="190.0" y="406.8" width="143.4" height="33.2" rx="4" fill="#dc2626"/>
+<text x="341.4" y="428.4" text-anchor="start" font-family="Arial" font-size="13" fill="#111827">0.3246</text>
+</svg>

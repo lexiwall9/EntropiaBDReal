@@ -1,0 +1,8 @@
+﻿Origen,Destino,Peso_IM,Probabilidad_Direccion,Probabilidad_Opuesta,Umbral,Cumple_Umbral,Regla_Usada
+sysBP,prevalentHyp,0.365578,0.989011,0.855102,0.6,True,P(prevalentHyp=No | sysBP=Bajo)
+age,sysBP,0.077064,0.516074,0.516074,0.6,False,P(sysBP=Alto | age=Alto)
+age,totChol,0.061497,0.499577,0.499577,0.6,False,P(totChol=Bajo | age=Bajo)
+sysBP,BMI,0.054336,0.476754,0.476754,0.6,False,P(BMI=Bajo | sysBP=Bajo)
+age,currentSmoker,0.031935,0.655668,0.426997,0.6,True,P(currentSmoker=No | age=Alto)
+sysBP,heartRate,0.018291,0.415892,0.415892,0.6,False,P(heartRate=Bajo | sysBP=Bajo)
+age,diabetes,0.005831,0.994928,0.57971,0.6,True,P(diabetes=No | age=Bajo)

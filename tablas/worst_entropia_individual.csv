@@ -1,0 +1,9 @@
+﻿Variable,Descripcion,Categorias,Entropia
+age,Edad,"Alto:208, Bajo:208, Medio:208",1.584963
+BMI,Indice de masa corporal,"Alto:208, Bajo:208, Medio:208",1.584963
+sysBP,Presion sistolica,"Alto:208, Bajo:208, Medio:208",1.584963
+totChol,Colesterol total,"Alto:208, Bajo:208, Medio:208",1.584963
+heartRate,Frecuencia cardiaca,"Alto:208, Bajo:208, Medio:208",1.584963
+prevalentHyp,Hipertension,"No:310, Si:314",0.99997
+currentSmoker,Fumador actual,"No:300, Si:324",0.998933
+diabetes,Diabetes,"No:587, Si:37",0.324639

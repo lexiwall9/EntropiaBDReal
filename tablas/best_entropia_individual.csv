@@ -1,0 +1,9 @@
+﻿Variable,Descripcion,Categorias,Entropia
+age,Edad,"Alto:1182, Bajo:1183, Medio:1182",1.584962
+BMI,Indice de masa corporal,"Alto:1182, Bajo:1183, Medio:1182",1.584962
+sysBP,Presion sistolica,"Alto:1182, Bajo:1183, Medio:1182",1.584962
+totChol,Colesterol total,"Alto:1182, Bajo:1183, Medio:1182",1.584962
+heartRate,Frecuencia cardiaca,"Alto:1182, Bajo:1183, Medio:1182",1.584962
+currentSmoker,Fumador actual,"No:1815, Si:1732",0.999605
+prevalentHyp,Hipertension,"No:2567, Si:980",0.850346
+diabetes,Diabetes,"No:3478, Si:69",0.138359

@@ -1,0 +1,4 @@
+Kruskal maximo:
+1. Ordenar aristas por IM descendente.
+2. Agregar la arista si no forma ciclo.
+3. Detenerse con n-1 aristas.

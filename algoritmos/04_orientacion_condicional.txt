@@ -1,0 +1,5 @@
+Para cada arista Xi--Xj del MST:
+1. Calcular max P(Xi | Xj).
+2. Calcular max P(Xj | Xi).
+3. Orientar hacia la variable con mayor probabilidad condicional.
+4. Marcar la direccion fuerte si supera theta=0.6.

@@ -1,0 +1,8 @@
+﻿Origen,Destino,Peso_IM
+prevalentHyp,sysBP,0.435998
+age,currentSmoker,0.062325
+age,sysBP,0.047526
+prevalentHyp,BMI,0.043403
+sysBP,heartRate,0.028467
+totChol,sysBP,0.011736
+diabetes,BMI,0.008889

@@ -1,0 +1,2 @@
+H(X) = - sum p(x) log2 p(x)
+Se calcula sobre las categorias discretizadas de cada predictor.
